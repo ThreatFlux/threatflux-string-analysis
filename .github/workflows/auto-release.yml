@@ -129,7 +129,7 @@ jobs:
       actions: write # Dispatches release.yml when the release falls back to GITHUB_TOKEN.
       contents: write # Pushes the release commit and tag and creates the GitHub Release.
       pull-requests: write # Required by the reusable release job (release pull request mode).
-    uses: ThreatFlux/github_actions/.github/workflows/reusable-auto-release.yml@24f99af44824da77a11e9cbaaa00a176eead27dd # signed release guard candidate
+    uses: ThreatFlux/github_actions/.github/workflows/reusable-auto-release.yml@e8dbd232ed76462ee8b99f75574096b33dae9fe7 # signed release guard candidate
     with:
       bump: ${{ github.event.inputs.version_bump || 'auto' }}
       # Only a manual dispatch can request a dry run; workflow_run always releases.
