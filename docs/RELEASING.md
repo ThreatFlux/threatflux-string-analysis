@@ -73,7 +73,11 @@ use.
    selects a major bump, including from a pre-1.0 version.
 
    If the range since the last tag contains only non-breaking `chore:` or
-   `docs:` commits, the automatic run skips the version bump. After CI and
+   `docs:` commits, the automatic run skips the version bump, with one
+   exception. When a dependency requirement that the published crate ships
+   changed since the last tag, the run proposes a patch release, so the
+   repositories that use this crate can move to it. Changes to `Cargo.lock` or
+   development dependencies alone still release nothing. After CI and
    Security pass on `main`, dispatch `auto-release.yml` with an explicit bump
    to propose a maintenance release. This command requests a patch release.
 
