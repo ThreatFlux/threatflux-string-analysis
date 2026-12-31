@@ -36,7 +36,7 @@ integers from 0 through 10, not CVSS scores, probabilities, or a stable mapping
 to another product's risk levels.
 
 The built-in provider and analyzer emit the following stable identifiers within
-the 0.2 release line:
+the 1.x release line:
 
 | Identifier                            | Category       | Policy        | Severity |
 | ------------------------------------- | -------------- | ------------- | -------: |
@@ -93,7 +93,7 @@ then add its own definitions.
 
 Pattern names should be unique and stable within a compatible release line
 because downstream systems may use them for explanation or suppression. The
-0.2 built-in rename mapping is documented in
+built-in patterns renamed between 0.1 and 0.2 are listed in
 [`MIGRATING_TO_0.2.md`](MIGRATING_TO_0.2.md). Adding a duplicate name is invalid.
 Updating a pattern validates the replacement before changing the active set, so
 an invalid regular expression cannot silently remove a working definition.

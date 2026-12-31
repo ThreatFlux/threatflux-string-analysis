@@ -7,7 +7,7 @@ workflow.
 ## Prepare
 
 1. Choose the version from public API, behavior, MSRV, pattern-policy, and
-   serialization compatibility changes. A pre-1.0 minor bump can be breaking.
+   serialization compatibility changes.
 2. Update README installation snippets and migration guidance. Move release
    notes from `Unreleased` into a dated `## [X.Y.Z] - YYYY-MM-DD` section in
    `CHANGELOG.md` and update its comparison links; that section becomes the
@@ -70,7 +70,7 @@ use.
 2. Once CI and Security pass on `main`, `auto-release.yml` opens a release
    pull request for the version bump. The strongest conventional commit since
    the last tag determines the bump. A `BREAKING CHANGE` footer or `!` marker
-   selects a major bump, including from a pre-1.0 version.
+   selects a major bump.
 
    If the range since the last tag contains only non-breaking `chore:` or
    `docs:` commits, the automatic run skips the version bump, with one

@@ -1,7 +1,7 @@
 # Testing
 
-ThreatFlux String Analysis supports Rust 1.95.0 or newer. The repository pins
-Rust 1.97.1 for stable development and CI.
+ThreatFlux String Analysis supports Rust 1.95.0 or newer. Development and CI use
+the stable toolchain pinned in `rust-toolchain.toml`.
 
 ## Fast local loop
 

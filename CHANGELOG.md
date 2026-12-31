@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-11-22
+
 ### Changed
 
 - Replaced the unmaintained `chrono` dependency with `time` (RUSTSEC-2026-0543).
@@ -128,7 +130,7 @@ See [`docs/MIGRATING_TO_0.2.md`](docs/MIGRATING_TO_0.2.md) for upgrade guidance.
 
 ### Changed
 
-- Declared Rust 1.95.0 as the package's minimum supported Rust version.
+- Declared Rust 1.75.0 as the package's minimum supported Rust version.
 - Updated dependencies and compatibility fixes for the initial published API.
 
 ## [0.1.0] - 2025-08-14
@@ -138,7 +140,8 @@ See [`docs/MIGRATING_TO_0.2.md`](docs/MIGRATING_TO_0.2.md) for upgrade guidance.
 - Initial standalone string tracking, categorization, entropy, pattern,
   filtering, search, and related-string APIs extracted for file-scanner use.
 
-[Unreleased]: https://github.com/ThreatFlux/threatflux-string-analysis/compare/v0.2.3...HEAD
+[Unreleased]: https://github.com/ThreatFlux/threatflux-string-analysis/compare/v1.0.2...HEAD
+[1.0.0]: https://github.com/ThreatFlux/threatflux-string-analysis/compare/v0.2.5...v1.0.0
 [0.2.3]: https://github.com/ThreatFlux/threatflux-string-analysis/compare/v0.2.2...v0.2.3
 [0.2.2]: https://github.com/ThreatFlux/threatflux-string-analysis/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/ThreatFlux/threatflux-string-analysis/compare/v0.2.0...v0.2.1
