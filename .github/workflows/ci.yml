@@ -155,7 +155,7 @@ jobs:
         # The pinned installer commit also pins tool versions and checksums.
         uses: taiki-e/install-action@fe39cc19c8f6b1bc171c48a13a5da942d7cdecbd # v2.91.13
         with:
-          tool: cargo-llvm-cov@0.9.1
+          tool: cargo-llvm-cov@0.9.4
 
       - name: Generate coverage
         run: cargo llvm-cov --workspace --all-features --locked --lcov --output-path lcov.info
