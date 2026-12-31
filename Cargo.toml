@@ -34,7 +34,7 @@ include = [
 [dependencies]
 regex = "1.13.2"
 serde = { version = "1.0.230", features = ["derive"] }
-thiserror = "2.0.27"
+thiserror = "2.0.28"
 time = { version = "0.3.55", features = ["large-dates", "macros", "parsing"] }
 
 [dev-dependencies]
