@@ -6,6 +6,22 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-26
+
+### Changed
+
+- Updated `serde` to 1.0.230 and `thiserror` to 2.0.24, and refreshed the
+  locked dependencies to their latest stable versions.
+
+## [1.0.1] - 2026-12-17
+
+### Changed
+
+- Moved the development toolchain to Rust 1.100.1 and refreshed the locked
+  dependencies, including the Serde crates at 1.0.230.
+- Documented the supported 1.x install line and the 1.0 security support
+  policy.
+
 ## [1.0.0] - 2026-11-22
 
 ### Changed
@@ -16,6 +32,20 @@ All notable changes to this project are documented here. The format follows
   ranges. Serialized timestamps keep the existing UTC format and precision.
   See [the migration guide](docs/BEHAVIOR.md#ingestion-and-timestamps).
 - Updated `regex` to 1.13.2 and refreshed its locked dependencies.
+
+## [0.2.5] - 2026-11-13
+
+### Changed
+
+- Updated the release tooling: publication runs one at a time, previews are
+  read-only, and releases use the verified publisher.
+
+## [0.2.4] - 2026-11-12
+
+### Changed
+
+- Refreshed dependencies to their latest stable versions, including
+  `thiserror` 2.0.21 and the `serde_json` dev-dependency 1.0.154.
 
 ## [0.2.3] - 2026-10-06
 
@@ -141,7 +171,11 @@ See [`docs/MIGRATING_TO_0.2.md`](docs/MIGRATING_TO_0.2.md) for upgrade guidance.
   filtering, search, and related-string APIs extracted for file-scanner use.
 
 [Unreleased]: https://github.com/ThreatFlux/threatflux-string-analysis/compare/v1.0.2...HEAD
+[1.0.2]: https://github.com/ThreatFlux/threatflux-string-analysis/compare/v1.0.1...v1.0.2
+[1.0.1]: https://github.com/ThreatFlux/threatflux-string-analysis/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/ThreatFlux/threatflux-string-analysis/compare/v0.2.5...v1.0.0
+[0.2.5]: https://github.com/ThreatFlux/threatflux-string-analysis/compare/v0.2.4...v0.2.5
+[0.2.4]: https://github.com/ThreatFlux/threatflux-string-analysis/compare/v0.2.3...v0.2.4
 [0.2.3]: https://github.com/ThreatFlux/threatflux-string-analysis/compare/v0.2.2...v0.2.3
 [0.2.2]: https://github.com/ThreatFlux/threatflux-string-analysis/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/ThreatFlux/threatflux-string-analysis/compare/v0.2.0...v0.2.1

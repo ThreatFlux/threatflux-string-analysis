@@ -11,7 +11,8 @@ This guide covers the local workflow for ThreatFlux String Analysis. Read
 - Git
 
 The repository pins its development toolchain in `rust-toolchain.toml`; the first
-command below installs it with rustfmt and Clippy. The crate has no required
+command below installs it with rustfmt and Clippy. It needs rustup 1.28 or newer;
+with an older rustup, run `rustup show` instead. The crate has no required
 native system libraries.
 
 ```bash
