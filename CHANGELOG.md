@@ -6,6 +6,10 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Raised the minimum `thiserror` requirement from 2.0.24 to 2.0.28.
+
 ## [1.0.2] - 2026-12-26
 
 ### Changed
