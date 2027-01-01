@@ -10,11 +10,13 @@ This guide covers the local workflow for ThreatFlux String Analysis. Read
 - `rustfmt` and Clippy
 - Git
 
-The repository pins its stable development toolchain to Rust 1.97.1. The crate
-has no required native system libraries.
+The repository pins its development toolchain in `rust-toolchain.toml`; the first
+command below installs it with rustfmt and Clippy. It needs rustup 1.28 or newer;
+with an older rustup, run `rustup show` instead. The crate has no required
+native system libraries.
 
 ```bash
-rustup toolchain install 1.97.1 --profile minimal --component rustfmt,clippy
+rustup toolchain install
 cargo check --all-targets --all-features --locked
 ```
 
@@ -24,6 +26,8 @@ Optional repository checks use the following tools:
 cargo install --locked cargo-audit
 cargo install --locked cargo-deny
 cargo install --locked cargo-semver-checks
+cargo install --locked cargo-llvm-cov
+cargo install --locked cargo-cyclonedx
 ```
 
 No setup script modifies the host or installs system packages. Install optional

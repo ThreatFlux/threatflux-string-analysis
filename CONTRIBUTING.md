@@ -45,10 +45,11 @@ review independently; maintainers may squash them when merging.
 
 ## API and behavior changes
 
-This crate is pre-1.0, but compatibility still matters. Call out removed or
-renamed public items, changed defaults or trait bounds, new error paths,
-serialized representation changes, and altered filtering or ordering. Run
-`cargo-semver-checks` when a release baseline is available.
+The public API follows Semantic Versioning, so a breaking change needs a new
+major version. Call out removed or renamed public items, changed defaults or
+trait bounds, new error paths, serialized representation changes, and altered
+filtering or ordering. Run `make semver` to compare the public API with the
+latest release.
 
 Capacity and filtering changes require tests for:
 

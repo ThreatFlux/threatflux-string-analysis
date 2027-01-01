@@ -1,7 +1,7 @@
 # Behavior and limits
 
 This document defines the observable behavior of ThreatFlux String Analysis
-0.2. The Rust API documentation remains authoritative for individual fields and
+1.x. The Rust API documentation remains authoritative for individual fields and
 methods.
 
 ## Data model
@@ -27,7 +27,7 @@ infallible. `StringTracker::with_config` validates a caller-provided
 `AnalysisConfig` and returns an error for unusable capacity values, invalid
 thresholds, and other inconsistent settings.
 
-The 0.2 defaults are:
+The defaults are:
 
 | Setting                                 |     Default | Meaning                                           |
 | --------------------------------------- | ----------: | ------------------------------------------------- |

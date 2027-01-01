@@ -16,6 +16,19 @@ security-pipeline enrichment. Its indicators are evidence for an application to
 interpret; they are not malware verdicts, reputation data, or a replacement for
 validation by a security analyst.
 
+## Contents
+
+- [Highlights](#highlights)
+- [Install](#install)
+- [Quick start](#quick-start)
+- [Configure retention](#configure-retention)
+- [Filter statistics](#filter-statistics)
+- [Custom analysis](#custom-analysis)
+- [Behavioral boundaries](#behavioral-boundaries)
+- [Examples and guides](#examples-and-guides)
+- [Development and security](#development-and-security)
+- [License](#license)
+
 ## Highlights
 
 - Track occurrences, source files, timestamps, and discovery context
@@ -171,6 +184,8 @@ semantics.
   integration boundaries
 - [Migrating timestamps to 1.0](https://github.com/ThreatFlux/threatflux-string-analysis/blob/main/docs/BEHAVIOR.md#ingestion-and-timestamps) —
   update callers to the `Timestamp` API
+- [Migrating to 0.2](https://github.com/ThreatFlux/threatflux-string-analysis/blob/main/docs/MIGRATING_TO_0.2.md) —
+  configuration, error, and filter changes since 0.1
 
 ## Development and security
 
