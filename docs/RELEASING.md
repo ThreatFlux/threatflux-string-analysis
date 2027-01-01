@@ -89,10 +89,13 @@ use.
    process. Once CI and Security pass on its merge commit, `auto-release.yml`
    tags the manifest version. Automatic tagging verifies that the merge
    introduced the version from the signed `automation/release` proposal and
-   retained its reviewed base and tree. If another commit reaches `main`
-   before tagging, automatic tagging stops. A maintainer can create an
-   annotated `vX.Y.Z` or `vX.Y.Z-prerelease` tag from a verified `main` commit
-   whose manifest already declares that version. Release tags with SemVer build
+   retained its reviewed base and tree. The tag goes on the merge commit, also
+   if another commit has reached `main` by then. If CI or Security fails on
+   the merge commit, the run names the version and fails, or only warns if
+   both also started for a newer commit. Automatic tagging then waits until
+   the failed check passes on a rerun. A maintainer can create an annotated
+   `vX.Y.Z` or `vX.Y.Z-prerelease` tag from a verified `main` commit whose
+   manifest already declares that version. Release tags with SemVer build
    metadata (`+...`) are not supported.
 4. The tag starts `release.yml`, which validates its provenance, builds and
    tests every target, and publishes the crate. A version that is already on
