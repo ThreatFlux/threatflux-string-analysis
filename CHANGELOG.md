@@ -4,11 +4,9 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-Version 1.0.3 has no section here.
-[GitHub Releases](https://github.com/ThreatFlux/threatflux-string-analysis/releases/tag/v1.0.3)
-has its notes.
-
 ## [Unreleased]
+
+## [1.0.3] - 2027-01-01
 
 ### Changed
 
@@ -178,7 +176,8 @@ See [`docs/MIGRATING_TO_0.2.md`](docs/MIGRATING_TO_0.2.md) for upgrade guidance.
 - Initial standalone string tracking, categorization, entropy, pattern,
   filtering, search, and related-string APIs extracted for file-scanner use.
 
-[Unreleased]: https://github.com/ThreatFlux/threatflux-string-analysis/compare/v1.0.2...HEAD
+[Unreleased]: https://github.com/ThreatFlux/threatflux-string-analysis/compare/v1.0.3...HEAD
+[1.0.3]: https://github.com/ThreatFlux/threatflux-string-analysis/compare/v1.0.2...v1.0.3
 [1.0.2]: https://github.com/ThreatFlux/threatflux-string-analysis/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/ThreatFlux/threatflux-string-analysis/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/ThreatFlux/threatflux-string-analysis/compare/v0.2.5...v1.0.0
