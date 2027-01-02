@@ -8,12 +8,12 @@ workflow.
 
 1. Choose the version from public API, behavior, MSRV, pattern-policy, and
    serialization compatibility changes.
-2. Update README installation snippets and migration guidance. Move release
-   notes from `Unreleased` into a dated `## [X.Y.Z] - YYYY-MM-DD` section in
-   `CHANGELOG.md` and update its comparison links; that section becomes the
-   GitHub release notes. `auto-release.yml` proposes the version bump in
-   `Cargo.toml` and `Cargo.lock`. Bump them yourself only when you tag a release
-   by hand.
+2. Update README installation snippets and migration guidance. Keep release
+   notes under `Unreleased` in `CHANGELOG.md`. `auto-release.yml` proposes the
+   version bump in `Cargo.toml` and `Cargo.lock`, moves the notes into a dated
+   `## [X.Y.Z] - YYYY-MM-DD` section and updates the comparison links. That
+   section becomes the GitHub release notes. Make these changes yourself only
+   when you tag a release by hand.
 3. Confirm the package description, license, repository and documentation URLs,
    categories, keywords, and include set.
 4. Run the complete matrix in [`../TESTING.md`](../TESTING.md).
